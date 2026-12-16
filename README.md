@@ -1,41 +1,41 @@
 <div align="center">
 
-<!-- 海边拱窗晨光画报 Hero (Light / Dark 自适应) -->
+<!-- 像素科技轨道终端 Banner (Light / Dark 自适应) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-light.svg" alt="inkmote serene coastal editorial banner" width="100%" />
+  <img src="./assets/hero-dark.svg" alt="inkmote pixel sci-fi tech banner" width="100%" />
 </picture>
 
 <br />
 <br />
 
-<!-- 极简靛蓝与暖琥珀徽章 -->
+<!-- HUD 科技状态徽章 -->
 <p>
   <a href="https://github.com/inkmote">
-    <img src="https://img.shields.io/badge/harbor-inkmote-1E3A5F?style=flat-square&labelColor=0F1722" alt="inkmote harbor" />
+    <img src="https://img.shields.io/badge/NODE-INKMOTE-22D3EE?style=flat-square&labelColor=0B0B10" alt="Node Inkmote" />
   </a>
-  <img src="https://img.shields.io/badge/edition-quiet%20journal-B45309?style=flat-square&labelColor=0F1722" alt="quiet journal" />
+  <img src="https://img.shields.io/badge/INTERFACE-PIXEL%20HUD-3B82F6?style=flat-square&labelColor=0B0B10" alt="Pixel HUD" />
   <a href="https://github.com/inkmote?tab=followers">
-    <img src="https://img.shields.io/github/followers/inkmote?label=readers&style=flat-square&color=1E3A5F&labelColor=0F1722" alt="followers" />
+    <img src="https://img.shields.io/github/followers/inkmote?label=PEERS&style=flat-square&color=10B981&labelColor=0B0B10" alt="GitHub Followers" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=inkmote&label=visits&color=B45309&style=flat-square" alt="visits" />
+  <img src="https://komarev.com/ghpvc/?username=inkmote&label=PACKETS&color=3B82F6&style=flat-square" alt="Profile Visitors" />
 </p>
 
 <br />
 
-<!-- 瑞士极简三栏创作画报 (Light / Dark 自适应) -->
+<!-- 系统遥测与电路拓扑面板 (Light / Dark 自适应) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
-  <img src="./assets/bento-light.svg" alt="inkmote notes on craft" width="100%" />
+  <img src="./assets/bento-dark.svg" alt="inkmote pixel tech telemetry" width="100%" />
 </picture>
 
 <br />
 <br />
 
-<!-- 海潮靛蓝 × 暖阳金 贡献轨迹 (Light / Dark 自适应) -->
-<h3>Tide &amp; Traces · 贡献潮汐</h3>
+<!-- 赛博矩阵贡献贪吃蛇 (Light / Dark 自适应) -->
+<h3>[02] DATA GRID // CONTRIBUTION MATRIX</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inkmote/inkmote/output/github-contribution-grid-snake-dark.svg" />
@@ -46,34 +46,38 @@
 <br />
 <br />
 
-<!-- 日系邮戳海边明信片 (Light / Dark 自适应) -->
+<!-- 信号波形与终端日志 (Light / Dark 自适应) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/note-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/note-light.svg" />
-  <img src="./assets/note-light.svg" alt="inkmote coastal postcard" width="100%" />
+  <img src="./assets/note-dark.svg" alt="inkmote pixel sci-fi transmission" width="100%" />
 </picture>
 
 <br />
 
 <details>
-  <summary><b>翻开一页海边随笔</b></summary>
+  <summary><b><code>$ cat ./system_log.txt</code> · 展开终端日志</b></summary>
   <br />
   <table>
     <tr>
-      <th align="center">Page</th>
-      <th align="left">Quiet Note</th>
+      <th align="center">PID</th>
+      <th align="left">LOG ENTRY</th>
+      <th align="center">STATE</th>
     </tr>
     <tr>
-      <td align="center"><code>p.01</code></td>
-      <td align="left">慢慢来，把每一段代码都当成写给未来自己的信。</td>
+      <td align="center"><code>0x01</code></td>
+      <td align="left">Initializing clean code &amp; modular architecture</td>
+      <td align="center"><code>OK</code></td>
     </tr>
     <tr>
-      <td align="center"><code>p.02</code></td>
-      <td align="left">留白不是空白，是让思绪和视线都能歇脚的地方。</td>
+      <td align="center"><code>0x02</code></td>
+      <td align="left">Syncing AI workflows &amp; developer automation</td>
+      <td align="center"><code>RUNNING</code></td>
     </tr>
     <tr>
-      <td align="center"><code>p.03</code></td>
-      <td align="left">今天也请记得抬头看看窗外的天色，祝你顺心。</td>
+      <td align="center"><code>0x03</code></td>
+      <td align="left">Rendering pixel-perfect retro-futuristic interfaces</td>
+      <td align="center"><code>READY</code></td>
     </tr>
   </table>
 </details>
@@ -81,7 +85,7 @@
 <br />
 
 <p>
-  <sub>Quiet Harbor · Warm Sun &amp; Gentle Tides · @inkmote</sub>
+  <code>[ END OF TRANSMISSION // NODE: INKMOTE // SIGNAL: 100% ]</code>
 </p>
 
 </div>

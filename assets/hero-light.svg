@@ -1,86 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-label="inkmote healing calm sanctuary banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" aria-label="inkmote serene coastal editorial banner">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FAF5FF"/>
-      <stop offset="100%" stop-color="#F3FBF8"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4E9D8"/>
+      <stop offset="100%" stop-color="#FCEBD2"/>
     </linearGradient>
-    <radialGradient id="orbA" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbB" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="cardClip">
-      <rect x="8" y="8" width="884" height="240" rx="20"/>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#89A7C2"/>
+      <stop offset="100%" stop-color="#4B6E91"/>
+    </linearGradient>
+    <clipPath id="archClip">
+      <path d="M 610 108 A 104 86 0 0 1 818 108 L 818 238 L 610 238 Z"/>
     </clipPath>
     <style>
       .serif { font-family: Georgia, "Songti SC", "Noto Serif SC", "Times New Roman", serif; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", Roboto, sans-serif; }
       .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
-      .breathe1 { transform-origin: 736px 128px; animation: breathe 8s ease-in-out infinite; }
-      .breathe2 { transform-origin: 736px 128px; animation: breathe 8s ease-in-out infinite 0.8s; }
-      .breathe3 { transform-origin: 736px 128px; animation: breathe 8s ease-in-out infinite 1.6s; }
-      .drift { animation: gentleDrift 9s ease-in-out infinite; }
-      .dotPulse { animation: pulse 4s ease-in-out infinite; }
-      @keyframes breathe {
-        0%, 100% { transform: scale(0.92); opacity: 0.45; }
-        50% { transform: scale(1.08); opacity: 0.85; }
+      .wave1 { animation: shimmer 5s ease-in-out infinite; }
+      .wave2 { animation: shimmer 5s ease-in-out infinite 1.4s; }
+      .wave3 { animation: shimmer 5s ease-in-out infinite 2.8s; }
+      .sunGlow { animation: glow 6s ease-in-out infinite; }
+      @keyframes shimmer {
+        0%, 100% { opacity: 0.35; transform: translateX(0px); }
+        50% { opacity: 0.9; transform: translateX(4px); }
       }
-      @keyframes gentleDrift {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-6px); }
-      }
-      @keyframes pulse {
-        0%, 100% { opacity: 0.55; }
-        50% { opacity: 1; }
+      @keyframes glow {
+        0%, 100% { opacity: 0.28; }
+        50% { opacity: 0.55; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .breathe1, .breathe2, .breathe3, .drift, .dotPulse { animation: none !important; }
+        .wave1, .wave2, .wave3, .sunGlow { animation: none !important; }
       }
     </style>
   </defs>
 
-  <!-- Main Soft Rounded Container -->
-  <rect x="8" y="8" width="884" height="240" rx="20" fill="url(#bgGrad)" stroke="#E9DDFB" stroke-width="1.5"/>
+  <!-- Warm Editorial Paper Frame -->
+  <rect x="8" y="8" width="884" height="260" rx="14" fill="#FAF8F4" stroke="#E2DDD2" stroke-width="1.5"/>
+  <!-- Inner Fine Editorial Border -->
+  <rect x="20" y="20" width="860" height="236" rx="8" fill="none" stroke="#D6D0C4" stroke-width="0.9"/>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Soft Ambient Mist Orbs -->
-    <circle cx="150" cy="40" r="190" fill="url(#orbA)"/>
-    <circle cx="740" cy="180" r="220" fill="url(#orbB)"/>
+  <!-- Left Column: Editorial Typography -->
+  <g transform="translate(52, 46)">
+    <!-- Top Issue Line -->
+    <text x="0" y="12" fill="#B45309" font-size="11" font-weight="700" letter-spacing="2" class="mono">ISSUE 01 · QUIET HARBOR</text>
+    <line x1="0" y1="24" x2="480" y2="24" stroke="#D6D0C4" stroke-width="1"/>
 
-    <!-- Subtle Organic Wave Lines -->
-    <path d="M -20 212 Q 200 176 430 206 T 920 186" fill="none" stroke="#7C3AED" stroke-opacity="0.12" stroke-width="1.5"/>
-    <path d="M -20 226 Q 230 194 460 222 T 920 202" fill="none" stroke="#059669" stroke-opacity="0.16" stroke-width="1.5"/>
+    <!-- Serif Wordmark -->
+    <text x="0" y="96" fill="#0F172A" font-size="56" font-weight="700" letter-spacing="2" class="serif">inkmote</text>
 
-    <!-- Right Mindful Breathing Halo & Botanical Emblem -->
-    <g>
-      <circle cx="736" cy="128" r="82" fill="none" stroke="#059669" stroke-opacity="0.22" stroke-width="1.2" class="breathe1"/>
-      <circle cx="736" cy="128" r="58" fill="#ECFDF5" fill-opacity="0.7" stroke="#C6F6D5" stroke-width="1.2" class="breathe2"/>
-      <circle cx="736" cy="128" r="34" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.45" stroke-width="1.5" class="breathe3"/>
-      <!-- Clean Botanical Leaf Vector Icon (1.8px stroke) -->
-      <g class="drift" transform="translate(718, 110)" fill="none" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M 6 30 C 6 16 16 6 30 6 C 30 20 20 30 6 30 Z"/>
-        <path d="M 6 30 L 21 15"/>
-        <path d="M 14 22 L 14 14"/>
-        <path d="M 14 22 L 22 22"/>
-      </g>
-    </g>
+    <!-- Warm Amber Accent Dash -->
+    <rect x="2" y="114" width="44" height="2.5" rx="1.25" fill="#B45309"/>
 
-    <!-- Left Editorial Content -->
-    <g transform="translate(52, 46)">
-      <!-- Calm Status Pill -->
-      <rect x="0" y="0" width="212" height="28" rx="14" fill="#FFFFFF" stroke="#E9DDFB" stroke-width="1.2"/>
-      <circle cx="16" cy="14" r="4" fill="#059669" class="dotPulse"/>
-      <text x="28" y="18" fill="#475569" font-size="11.5" font-weight="600" letter-spacing="0.8" class="mono">SANCTUARY · CALM CRAFT</text>
-
-      <!-- Serif Display Title -->
-      <text x="0" y="92" fill="#0F172A" font-size="52" font-weight="700" letter-spacing="1.5" class="serif">inkmote</text>
-
-      <!-- Calm Tagline -->
-      <text x="2" y="128" fill="#475569" font-size="15.5" font-weight="400" class="sans">慢一点写代码，把每个界面都做成能深呼吸的安静角落。</text>
-      <text x="2" y="154" fill="#7C3AED" font-size="12.5" font-weight="500" letter-spacing="0.6" class="mono">Quiet craft · Mindful engineering · Digital garden</text>
-    </g>
+    <!-- Serene Tagline -->
+    <text x="0" y="148" fill="#475569" font-size="15" class="sans">在海风与晨光之间，写安静、克制、经得起时间打磨的代码。</text>
+    <text x="0" y="178" fill="#1E3A5F" font-size="12" font-weight="600" letter-spacing="1.2" class="mono">CRAFT · CLARITY · UNHURRIED PACE</text>
   </g>
+
+  <!-- Right Column: Arched Coastal Window Scene -->
+  <g clip-path="url(#archClip)">
+    <!-- Soft Morning Sky -->
+    <rect x="610" y="20" width="208" height="142" fill="url(#sky)"/>
+    <!-- Warm Sun Halo & Sun -->
+    <circle cx="714" cy="136" r="46" fill="#FDE68A" class="sunGlow"/>
+    <circle cx="714" cy="136" r="26" fill="#E59A4B"/>
+    <!-- Minimalist Distant Bird Silhouettes -->
+    <path d="M 654 88 Q 660 82 666 88 Q 672 82 678 88" fill="none" stroke="#1E3A5F" stroke-opacity="0.55" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 754 74 Q 758 70 762 74 Q 766 70 770 74" fill="none" stroke="#1E3A5F" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- Calm Ocean -->
+    <rect x="610" y="156" width="208" height="82" fill="url(#sea)"/>
+    <!-- Sunlight Reflections on Water -->
+    <line x1="686" y1="168" x2="742" y2="168" stroke="#FEF3C7" stroke-width="2" stroke-linecap="round" class="wave1"/>
+    <line x1="696" y1="180" x2="734" y2="180" stroke="#FEF3C7" stroke-width="1.8" stroke-linecap="round" class="wave2"/>
+    <line x1="704" y1="193" x2="726" y2="193" stroke="#FEF3C7" stroke-width="1.5" stroke-linecap="round" class="wave3"/>
+    <line x1="646" y1="208" x2="682" y2="208" stroke="#FEF3C7" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="746" y1="216" x2="786" y2="216" stroke="#FEF3C7" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+  <!-- Crisp Arch Window Frame -->
+  <path d="M 610 108 A 104 86 0 0 1 818 108 L 818 238 L 610 238 Z" fill="none" stroke="#1E3A5F" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="598" y1="238" x2="830" y2="238" stroke="#1E3A5F" stroke-opacity="0.5" stroke-width="1.5"/>
 </svg>

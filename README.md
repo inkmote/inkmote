@@ -1,41 +1,41 @@
 <div align="center">
 
-<!-- Hero Sanctuary Banner (Light / Dark 自适应) -->
+<!-- 海边拱窗晨光画报 Hero (Light / Dark 自适应) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-light.svg" alt="inkmote calm sanctuary banner" width="100%" />
+  <img src="./assets/hero-light.svg" alt="inkmote serene coastal editorial banner" width="100%" />
 </picture>
 
 <br />
 <br />
 
-<!-- 极简语义化状态徽章 -->
+<!-- 极简靛蓝与暖琥珀徽章 -->
 <p>
   <a href="https://github.com/inkmote">
-    <img src="https://img.shields.io/badge/inkmote-sanctuary-7C3AED?style=flat-square&labelColor=1B1829" alt="inkmote sanctuary" />
+    <img src="https://img.shields.io/badge/harbor-inkmote-1E3A5F?style=flat-square&labelColor=0F1722" alt="inkmote harbor" />
   </a>
-  <img src="https://img.shields.io/badge/pace-mindful%20craft-059669?style=flat-square&labelColor=1B1829" alt="mindful craft" />
+  <img src="https://img.shields.io/badge/edition-quiet%20journal-B45309?style=flat-square&labelColor=0F1722" alt="quiet journal" />
   <a href="https://github.com/inkmote?tab=followers">
-    <img src="https://img.shields.io/github/followers/inkmote?label=followers&style=flat-square&color=8B5CF6&labelColor=1B1829" alt="followers" />
+    <img src="https://img.shields.io/github/followers/inkmote?label=readers&style=flat-square&color=1E3A5F&labelColor=0F1722" alt="followers" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=inkmote&label=visitors&color=059669&style=flat-square" alt="visitors" />
+  <img src="https://komarev.com/ghpvc/?username=inkmote&label=visits&color=B45309&style=flat-square" alt="visits" />
 </p>
 
 <br />
 
-<!-- Soft Bento 个人概览卡片 (Light / Dark 自适应) -->
+<!-- 瑞士极简三栏创作画报 (Light / Dark 自适应) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
-  <img src="./assets/bento-light.svg" alt="inkmote profile overview" width="100%" />
+  <img src="./assets/bento-light.svg" alt="inkmote notes on craft" width="100%" />
 </picture>
 
 <br />
 <br />
 
-<!-- 森林绿 × 薰衣草紫 贡献贪吃蛇 (Light / Dark 自适应) -->
-<h3>Digital Garden · 贡献花园</h3>
+<!-- 海潮靛蓝 × 暖阳金 贡献轨迹 (Light / Dark 自适应) -->
+<h3>Tide &amp; Traces · 贡献潮汐</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inkmote/inkmote/output/github-contribution-grid-snake-dark.svg" />
@@ -46,34 +46,34 @@
 <br />
 <br />
 
-<!-- 治愈便签与呼吸提示卡片 (Light / Dark 自适应) -->
+<!-- 日系邮戳海边明信片 (Light / Dark 自适应) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/note-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/note-light.svg" />
-  <img src="./assets/note-light.svg" alt="inkmote mindful note" width="100%" />
+  <img src="./assets/note-light.svg" alt="inkmote coastal postcard" width="100%" />
 </picture>
 
 <br />
 
 <details>
-  <summary><b>打开今日份静心小记</b></summary>
+  <summary><b>翻开一页海边随笔</b></summary>
   <br />
   <table>
     <tr>
-      <th align="center">No.</th>
-      <th align="left">Gentle Reminder</th>
+      <th align="center">Page</th>
+      <th align="left">Quiet Note</th>
     </tr>
     <tr>
-      <td align="center"><code>01</code></td>
-      <td align="left">松开肩膀，喝口温水，休息本身就是创造力的一部分。</td>
+      <td align="center"><code>p.01</code></td>
+      <td align="left">慢慢来，把每一段代码都当成写给未来自己的信。</td>
     </tr>
     <tr>
-      <td align="center"><code>02</code></td>
-      <td align="left">好的作品不必喧哗，清晰与克制自有力量。</td>
+      <td align="center"><code>p.02</code></td>
+      <td align="left">留白不是空白，是让思绪和视线都能歇脚的地方。</td>
     </tr>
     <tr>
-      <td align="center"><code>03</code></td>
-      <td align="left">哪怕今天只向前推进了一小步，也已经很棒了。</td>
+      <td align="center"><code>p.03</code></td>
+      <td align="left">今天也请记得抬头看看窗外的天色，祝你顺心。</td>
     </tr>
   </table>
 </details>
@@ -81,7 +81,7 @@
 <br />
 
 <p>
-  <sub>Thanks for visiting · Take a slow breath and enjoy your day.</sub>
+  <sub>Quiet Harbor · Warm Sun &amp; Gentle Tides · @inkmote</sub>
 </p>
 
 </div>

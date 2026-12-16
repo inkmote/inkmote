@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="img" aria-label="Pixel RPG Divider">
+  <defs>
+    <style>
+      .pixel { shape-rendering: crispEdges; }
+      .twinkle { animation: twinkle 2s steps(2, end) infinite; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+  <g class="pixel">
+    <rect x="20" y="11" width="380" height="2" fill="#312e81"/>
+    <rect x="120" y="11" width="280" height="2" fill="#67e8f9" opacity="0.6"/>
+    <rect x="500" y="11" width="380" height="2" fill="#312e81"/>
+    <rect x="500" y="11" width="280" height="2" fill="#ff8fab" opacity="0.6"/>
+
+    <!-- Center Pixel Diamond & Sparkles -->
+    <g class="twinkle">
+      <rect x="424" y="10" width="4" height="4" fill="#67e8f9"/>
+      <rect x="472" y="10" width="4" height="4" fill="#ff8fab"/>
+      <rect x="448" y="4" width="4" height="16" fill="#ffd166"/>
+      <rect x="442" y="10" width="16" height="4" fill="#ffd166"/>
+      <rect x="446" y="8" width="8" height="8" fill="#fef08a"/>
+    </g>
+  </g>
+</svg>

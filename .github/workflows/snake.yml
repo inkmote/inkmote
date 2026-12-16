@@ -1,33 +1,32 @@
-
----
-
-### 2. 贪吃蛇动画自动生成脚本（`.github/workflows/snake.yml`）
-
-要让主页里的贪吃蛇动画自动读取你的贡献记录并每天定时更新，在 `inkmote/inkmote` 仓库中新建文件 **`.github/workflows/snake.yml`**，填入以下代码：
-
-```yaml
-name: Generate Snake Animation
+name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *" # 每天 UTC 0:00 自动刷新
-  workflow_dispatch: # 支持在 Actions 页面手动一键触发
+    # 每天 UTC 00:00（北京时间 08:00）自动刷新一次贪吃蛇贡献图
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
 
 jobs:
   generate:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    timeout-minutes: 5
+
     steps:
       - name: Generate github-contribution-grid-snake.svg
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: inkmote
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=ff6b9d&color_dots=#eef2ff,#c7d2fe,#a5b4fc,#818cf8,#6366f1
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=ff6b9d&color_dots=#161b22,#312e81,#6366f1,#a855f7,#ff6b9d
 
-      - name: Push to output branch
+      - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

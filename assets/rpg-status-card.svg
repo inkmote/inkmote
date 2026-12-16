@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="inkmote RPG Character Status and Skill Tree">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1226"/>
+      <stop offset="100%" stop-color="#191636"/>
+    </linearGradient>
+    <linearGradient id="hpBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4d79"/>
+      <stop offset="100%" stop-color="#ff8fab"/>
+    </linearGradient>
+    <linearGradient id="mpBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="expBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <style>
+      .pixel { shape-rendering: crispEdges; }
+      .mono {
+        font-family: "Courier New", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+      .pulseNode { animation: nodePulse 2.2s ease-in-out infinite; }
+      .pulseNode2 { animation: nodePulse 2.2s ease-in-out infinite 0.7s; }
+      .pulseNode3 { animation: nodePulse 2.2s ease-in-out infinite 1.4s; }
+      .blink { animation: blink 1.2s steps(2, end) infinite; }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.65; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="900" height="350" fill="#090a16" class="pixel"/>
+  <rect x="4" y="4" width="892" height="342" fill="url(#cardBg)" stroke="#67e8f9" stroke-width="2" class="pixel"/>
+  <rect x="10" y="10" width="880" height="330" fill="none" stroke="#312e81" stroke-width="2" class="pixel"/>
+
+  <!-- Top Header Bar -->
+  <rect x="10" y="10" width="880" height="34" fill="#1e1b4b" class="pixel"/>
+  <rect x="10" y="44" width="880" height="2" fill="#ffd166" class="pixel"/>
+  <text x="24" y="32" fill="#ffd166" font-size="14" font-weight="bold" letter-spacing="2" class="mono">◆ CHARACTER STATUS &amp; SKILL TREE</text>
+  <text x="720" y="32" fill="#67e8f9" font-size="12" font-weight="bold" class="mono">ID: #INK-0099  ● ONLINE</text>
+
+  <!-- LEFT PANEL: CHARACTER PROFILE -->
+  <g transform="translate(26, 62)">
+    <!-- Portrait Box -->
+    <rect x="0" y="0" width="112" height="112" fill="#0b0d1e" stroke="#ffd166" stroke-width="2" class="pixel"/>
+    <rect x="4" y="4" width="104" height="104" fill="#17153b" class="pixel"/>
+    <!-- Pixel Portrait Sprite -->
+    <g class="pixel" transform="translate(18, 12)">
+      <!-- Background Starburst -->
+      <rect x="8" y="8" width="4" height="4" fill="#ffd166"/>
+      <rect x="64" y="16" width="4" height="4" fill="#67e8f9"/>
+      <rect x="12" y="64" width="4" height="4" fill="#ff8fab"/>
+      <!-- Headphones / Hood -->
+      <rect x="16" y="4" width="44" height="8" fill="#ff6b9d"/>
+      <rect x="12" y="12" width="52" height="12" fill="#312e81"/>
+      <rect x="8" y="24" width="8" height="24" fill="#ff6b9d"/>
+      <rect x="60" y="24" width="8" height="24" fill="#ff6b9d"/>
+      <!-- Hair & Face -->
+      <rect x="16" y="20" width="44" height="12" fill="#1e1b4b"/>
+      <rect x="20" y="32" width="36" height="28" fill="#fde6d8"/>
+      <rect x="16" y="32" width="8" height="24" fill="#1e1b4b"/>
+      <rect x="52" y="32" width="8" height="24" fill="#1e1b4b"/>
+      <!-- Eyes -->
+      <rect x="24" y="40" width="8" height="8" fill="#0f172a"/>
+      <rect x="24" y="40" width="4" height="4" fill="#67e8f9"/>
+      <rect x="44" y="40" width="8" height="8" fill="#0f172a"/>
+      <rect x="44" y="40" width="4" height="4" fill="#67e8f9"/>
+      <!-- Smile & Blush -->
+      <rect x="20" y="48" width="4" height="4" fill="#ff8fab"/>
+      <rect x="52" y="48" width="4" height="4" fill="#ff8fab"/>
+      <rect x="34" y="52" width="8" height="4" fill="#f43f5e"/>
+      <!-- Collar -->
+      <rect x="16" y="60" width="44" height="24" fill="#312e81"/>
+      <rect x="28" y="60" width="20" height="12" fill="#ff6b9d"/>
+      <rect x="34" y="72" width="8" height="12" fill="#ffd166"/>
+    </g>
+
+    <!-- Character Identity -->
+    <g transform="translate(128, 4)">
+      <text x="0" y="16" fill="#ffd166" font-size="20" font-weight="bold" letter-spacing="2" class="mono">INKMOTE</text>
+      <text x="0" y="38" fill="#e2e8f0" font-size="12" class="mono">职业：像素炼金术士 / 冒险开发者</text>
+      <text x="0" y="58" fill="#a5b4fc" font-size="12" class="mono">称号：「星屑与代码的编织者」</text>
+      <text x="0" y="78" fill="#94a3b8" font-size="12" class="mono">阵营：混沌善良 · 开源公会</text>
+      <rect x="0" y="90" width="108" height="18" fill="#312e81" stroke="#ff8fab" stroke-width="1" class="pixel"/>
+      <text x="10" y="103" fill="#ff8fab" font-size="11" font-weight="bold" class="mono">★ RANK: SSR</text>
+      <rect x="116" y="90" width="128" height="18" fill="#0f172a" stroke="#67e8f9" stroke-width="1" class="pixel"/>
+      <text x="126" y="103" fill="#67e8f9" font-size="11" font-weight="bold" class="mono">QUEST: CODING</text>
+    </g>
+
+    <!-- HP / MP / EXP Bars -->
+    <g transform="translate(0, 134)">
+      <!-- HP -->
+      <text x="0" y="13" fill="#ff8fab" font-size="12" font-weight="bold" class="mono">HP</text>
+      <rect x="36" y="2" width="248" height="14" fill="#090a16" stroke="#475569" stroke-width="1.5" class="pixel"/>
+      <rect x="38" y="4" width="236" height="10" fill="url(#hpBar)" class="pixel"/>
+      <text x="294" y="13" fill="#f8fafc" font-size="11" class="mono">9999 / 9999</text>
+
+      <!-- MP -->
+      <text x="0" y="39" fill="#67e8f9" font-size="12" font-weight="bold" class="mono">MP</text>
+      <rect x="36" y="28" width="248" height="14" fill="#090a16" stroke="#475569" stroke-width="1.5" class="pixel"/>
+      <rect x="38" y="30" width="218" height="10" fill="url(#mpBar)" class="pixel"/>
+      <text x="294" y="39" fill="#f8fafc" font-size="11" class="mono">8888 / 9999</text>
+
+      <!-- EXP -->
+      <text x="0" y="65" fill="#ffd166" font-size="12" font-weight="bold" class="mono">EXP</text>
+      <rect x="36" y="54" width="248" height="14" fill="#090a16" stroke="#475569" stroke-width="1.5" class="pixel"/>
+      <rect x="38" y="56" width="198" height="10" fill="url(#expBar)" class="pixel"/>
+      <text x="294" y="65" fill="#fde047" font-size="11" class="mono">LV.99 (82%)</text>
+    </g>
+
+    <!-- Equipment / Buffs -->
+    <g transform="translate(0, 218)">
+      <rect x="0" y="0" width="388" height="54" fill="#0b0d1e" stroke="#334155" stroke-width="1.5" class="pixel"/>
+      <text x="12" y="20" fill="#ffd166" font-size="11" font-weight="bold" class="mono">⚔ EQUIPPED GEAR</text>
+      <text x="12" y="40" fill="#cbd5e1" font-size="11" class="mono">[武器] 机械键盘 +12   [饰品] 降噪耳机   [药水] 冰美式 ×99</text>
+    </g>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="434" y1="62" x2="434" y2="324" stroke="#312e81" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- RIGHT PANEL: ATTRIBUTES & SKILL TREE -->
+  <g transform="translate(454, 62)">
+    <text x="0" y="14" fill="#67e8f9" font-size="13" font-weight="bold" letter-spacing="1.5" class="mono">▸ CORE STATS · 角色属性</text>
+
+    <!-- Stat Bars -->
+    <g transform="translate(0, 26)">
+      <!-- STR / CODE -->
+      <text x="0" y="12" fill="#e2e8f0" font-size="11" class="mono">INT · 编码魔力</text>
+      <rect x="116" y="2" width="246" height="12" fill="#090a16" stroke="#334155" stroke-width="1" class="pixel"/>
+      <rect x="118" y="4" width="230" height="8" fill="#67e8f9" class="pixel"/>
+      <text x="372" y="12" fill="#67e8f9" font-size="11" font-weight="bold" class="mono">95</text>
+
+      <!-- DEX / CREATIVITY -->
+      <text x="0" y="34" fill="#e2e8f0" font-size="11" class="mono">DEX · 创意灵感</text>
+      <rect x="116" y="24" width="246" height="12" fill="#090a16" stroke="#334155" stroke-width="1" class="pixel"/>
+      <rect x="118" y="26" width="220" height="8" fill="#ff8fab" class="pixel"/>
+      <text x="372" y="34" fill="#ff8fab" font-size="11" font-weight="bold" class="mono">91</text>
+
+      <!-- AGI / DEBUG -->
+      <text x="0" y="56" fill="#e2e8f0" font-size="11" class="mono">AGI · 排障闪避</text>
+      <rect x="116" y="46" width="246" height="12" fill="#090a16" stroke="#334155" stroke-width="1" class="pixel"/>
+      <rect x="118" y="48" width="206" height="8" fill="#c084fc" class="pixel"/>
+      <text x="372" y="56" fill="#c084fc" font-size="11" font-weight="bold" class="mono">86</text>
+
+      <!-- LUK / GACHA -->
+      <text x="0" y="78" fill="#e2e8f0" font-size="11" class="mono">LUK · 抽卡欧气</text>
+      <rect x="116" y="68" width="246" height="12" fill="#090a16" stroke="#334155" stroke-width="1" class="pixel"/>
+      <rect x="118" y="70" width="188" height="8" fill="#ffd166" class="pixel"/>
+      <text x="372" y="78" fill="#ffd166" font-size="11" font-weight="bold" class="mono">78</text>
+    </g>
+
+    <!-- SKILL TREE -->
+    <text x="0" y="132" fill="#ffd166" font-size="13" font-weight="bold" letter-spacing="1.5" class="mono">▸ SKILL TREE · 技能树</text>
+
+    <g transform="translate(0, 144)">
+      <rect x="0" y="0" width="420" height="128" fill="#0b0d1e" stroke="#334155" stroke-width="1.5" class="pixel"/>
+
+      <!-- Connecting Lines -->
+      <path d="M 106 34 L 210 34 L 210 18 L 244 18" fill="none" stroke="#67e8f9" stroke-width="2" class="pixel"/>
+      <path d="M 106 34 L 210 34 L 210 64 L 244 64" fill="none" stroke="#ff8fab" stroke-width="2" class="pixel"/>
+      <path d="M 106 34 L 210 34 L 210 108 L 244 108" fill="none" stroke="#c084fc" stroke-width="2" class="pixel"/>
+      <path d="M 106 96 L 176 96 L 176 64 L 244 64" fill="none" stroke="#ffd166" stroke-width="2" stroke-dasharray="4 3" class="pixel"/>
+
+      <!-- Root Node 1 -->
+      <g class="pulseNode">
+        <rect x="14" y="18" width="96" height="32" fill="#1e1b4b" stroke="#67e8f9" stroke-width="2" class="pixel"/>
+        <text x="24" y="32" fill="#67e8f9" font-size="10" font-weight="bold" class="mono">CORE MAGIC</text>
+        <text x="24" y="44" fill="#f8fafc" font-size="9" class="mono">Web / FullStack</text>
+      </g>
+
+      <!-- Root Node 2 -->
+      <g class="pulseNode2">
+        <rect x="14" y="80" width="96" height="32" fill="#1e1b4b" stroke="#ffd166" stroke-width="2" class="pixel"/>
+        <text x="24" y="94" fill="#ffd166" font-size="10" font-weight="bold" class="mono">PASSIVE</text>
+        <text x="24" y="106" fill="#f8fafc" font-size="9" class="mono">Night Owl Lv.5</text>
+      </g>
+
+      <!-- Branch Node 1 -->
+      <g class="pulseNode">
+        <rect x="244" y="6" width="160" height="26" fill="#172554" stroke="#67e8f9" stroke-width="1.5" class="pixel"/>
+        <text x="254" y="23" fill="#e0f2fe" font-size="10" font-weight="bold" class="mono">★ UI / 交互咏唱  Lv.MAX</text>
+      </g>
+
+      <!-- Branch Node 2 -->
+      <g class="pulseNode2">
+        <rect x="244" y="50" width="160" height="26" fill="#3b0764" stroke="#ff8fab" stroke-width="1.5" class="pixel"/>
+        <text x="254" y="67" fill="#fce7f3" font-size="10" font-weight="bold" class="mono">★ AI / 召唤契约  Lv.05</text>
+      </g>
+
+      <!-- Branch Node 3 -->
+      <g class="pulseNode3">
+        <rect x="244" y="94" width="160" height="26" fill="#2e1065" stroke="#c084fc" stroke-width="1.5" class="pixel"/>
+        <text x="254" y="111" fill="#f3e8ff" font-size="10" font-weight="bold" class="mono">★ 系统 / 构筑术  Lv.04</text>
+      </g>
+    </g>
+  </g>
+</svg>

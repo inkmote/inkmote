@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="img" aria-label="Pixel RPG Divider">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="img" aria-label="Cozy Pixel Divider">
   <defs>
     <style>
       .pixel { shape-rendering: crispEdges; }
-      .twinkle { animation: twinkle 2s steps(2, end) infinite; }
+      .twinkle { animation: twinkle 3s steps(2, end) infinite; }
       @keyframes twinkle {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
+        50% { opacity: 0.45; }
       }
     </style>
   </defs>
   <g class="pixel">
-    <rect x="20" y="11" width="380" height="2" fill="#312e81"/>
-    <rect x="120" y="11" width="280" height="2" fill="#67e8f9" opacity="0.6"/>
-    <rect x="500" y="11" width="380" height="2" fill="#312e81"/>
-    <rect x="500" y="11" width="280" height="2" fill="#ff8fab" opacity="0.6"/>
+    <rect x="24" y="11" width="380" height="2" fill="#454969"/>
+    <rect x="140" y="11" width="264" height="2" fill="#81b29a" opacity="0.65"/>
+    <rect x="496" y="11" width="380" height="2" fill="#454969"/>
+    <rect x="496" y="11" width="264" height="2" fill="#d4a373" opacity="0.65"/>
 
-    <!-- Center Pixel Diamond & Sparkles -->
+    <!-- Center Cozy Pixel Sprout / Lantern -->
     <g class="twinkle">
-      <rect x="424" y="10" width="4" height="4" fill="#67e8f9"/>
-      <rect x="472" y="10" width="4" height="4" fill="#ff8fab"/>
-      <rect x="448" y="4" width="4" height="16" fill="#ffd166"/>
-      <rect x="442" y="10" width="16" height="4" fill="#ffd166"/>
-      <rect x="446" y="8" width="8" height="8" fill="#fef08a"/>
+      <rect x="424" y="10" width="4" height="4" fill="#a3d9a5"/>
+      <rect x="472" y="10" width="4" height="4" fill="#f6c177"/>
+      <rect x="448" y="5" width="4" height="14" fill="#fde68a"/>
+      <rect x="443" y="10" width="14" height="4" fill="#fde68a"/>
+      <rect x="447" y="9" width="6" height="6" fill="#fffbeb"/>
     </g>
   </g>
 </svg>

@@ -1,42 +1,40 @@
 <div align="center">
 
-<!-- 顶部二次元像素 RPG Banner -->
-<img src="./assets/hero-banner.svg" alt="inkmote RPG Pixel Anime Banner" width="100%" />
+<!-- 顶部治愈系像素小屋 Banner -->
+<img src="./assets/hero-banner.svg" alt="inkmote Cozy Pixel Cottage Banner" width="100%" />
 
 <br />
 <br />
 
-<!-- RPG 状态徽章 -->
+<!-- 暖色调像素风徽章 -->
 <p>
   <a href="https://github.com/inkmote">
-    <img src="https://img.shields.io/badge/PLAYER-INKMOTE-ffd166?style=for-the-badge&labelColor=17153b" alt="Player Inkmote" />
+    <img src="https://img.shields.io/badge/HELLO-INKMOTE-f6c177?style=for-the-badge&labelColor=231f2e" alt="Hello Inkmote" />
   </a>
-  <img src="https://img.shields.io/badge/CLASS-CODE%20MAGE-ff6b9d?style=for-the-badge&labelColor=17153b" alt="Class Code Mage" />
-  <img src="https://img.shields.io/badge/LV-99-67e8f9?style=for-the-badge&labelColor=17153b" alt="Level 99" />
+  <img src="https://img.shields.io/badge/VIBE-COZY%20PIXEL-a3d9a5?style=for-the-badge&labelColor=231f2e" alt="Cozy Pixel" />
+  <img src="https://img.shields.io/badge/MOOD-CALM%20%26%20CRAFTING-9ccfd8?style=for-the-badge&labelColor=231f2e" alt="Calm and Crafting" />
   <a href="https://github.com/inkmote?tab=followers">
-    <img src="https://img.shields.io/github/followers/inkmote?label=PARTY&style=for-the-badge&color=c084fc&labelColor=17153b" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/inkmote?label=FRIENDS&style=for-the-badge&color=ea9a97&labelColor=231f2e" alt="GitHub Followers" />
   </a>
 </p>
 
-<!-- 二次元像素访问计数器 -->
+<!-- 极简来访计数徽章 -->
 <p>
-  <sub>✨ 已有这么多位冒险者来访过此存档点 ✨</sub>
-  <br />
-  <img src="https://count.getloli.com/@inkmote?name=inkmote&theme=moebooru&padding=6&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto" alt="inkmote visitor counter" />
+  <img src="https://komarev.com/ghpvc/?username=inkmote&label=VISITORS&color=81b29a&style=flat-square" alt="Profile Visitors" />
 </p>
 
 <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 
-<!-- RPG 角色设定档案卡（属性面板 + 技能树） -->
-<h2>⚔️ CHARACTER SHEET · 角色设定档案</h2>
+<!-- 治愈系像素书桌状态面板 -->
+<h2>☕ PIXEL DESK · 像素工作台</h2>
 
-<img src="./assets/rpg-status-card.svg" alt="inkmote RPG Character Status and Skill Tree" width="100%" />
+<img src="./assets/pixel-desk-card.svg" alt="inkmote Cozy Pixel Desk Status" width="100%" />
 
 <br />
 <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 
-<!-- 贪吃蛇贡献图动画 -->
-<h2>🐍 PIXEL DUNGEON · 贡献贪吃蛇</h2>
+<!-- 森林草坪配色贪吃蛇贡献图 -->
+<h2>🌿 GARDEN SNAKE · 像素草坪贡献图</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inkmote/inkmote/output/github-contribution-grid-snake-dark.svg" />
@@ -47,41 +45,36 @@
 <br />
 <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 
-<!-- 二次元彩蛋区 -->
-<h2>🎮 ACG CORNER · 二次元彩蛋</h2>
+<!-- 日常小事与像素明信片 -->
+<h2>🏡 QUIET CORNER · 治愈角落</h2>
 
-<img src="./assets/anime-corner.svg" alt="inkmote Anime Watchlist and Quote" width="100%" />
+<img src="./assets/cozy-corner.svg" alt="inkmote Cozy Pixel Journal and Postcard" width="100%" />
 
 <br />
 
 <details>
-  <summary><b>🎁 点击开启隐藏宝箱 · 抽取今日随机台词 &amp; 隐藏设定</b></summary>
+  <summary><b>💌 拆开一封像素明信片 · 今日份温柔提醒</b></summary>
   <br />
   <table>
     <tr>
-      <th align="center">🎲 骰子</th>
-      <th align="left">✨ 二次元名台词库</th>
-      <th align="center">📺 出处</th>
+      <th align="center">🌱 编号</th>
+      <th align="left">✨ 一句小确幸</th>
     </tr>
     <tr>
-      <td align="center"><code>D20 · 01</code></td>
-      <td align="left">「如果是勇者辛美尔的话，他一定会这么做的。」</td>
-      <td align="center">葬送的芙莉莲</td>
+      <td align="center"><code>#01</code></td>
+      <td align="left">「记得喝口温水，伸个懒腰，休息也是进度条的一部分。」</td>
     </tr>
     <tr>
-      <td align="center"><code>D20 · 07</code></td>
-      <td align="left">「这一切都是命运石之门的选择！El Psy Kongroo.」</td>
-      <td align="center">命运石之门</td>
+      <td align="center"><code>#02</code></td>
+      <td align="left">「好的作品不是赶出来的，是一块一块像素安静搭出来的。」</td>
     </tr>
     <tr>
-      <td align="center"><code>D20 · 14</code></td>
-      <td align="left">「就算社恐到融化，也要把吉他弹下去！」</td>
-      <td align="center">孤独摇滚！</td>
+      <td align="center"><code>#03</code></td>
+      <td align="left">「哪怕今天只修好了一个小问题，也值得给自己点一盏暖灯。」</td>
     </tr>
     <tr>
-      <td align="center"><code>D20 · 20</code></td>
-      <td align="left">「大成功！今日写代码零 Bug，抽卡必出金！」</td>
-      <td align="center">隐藏彩蛋 ★</td>
+      <td align="center"><code>#04</code></td>
+      <td align="left">「慢一点没关系，晚风和星光都会等你。」</td>
     </tr>
   </table>
 </details>
@@ -89,9 +82,9 @@
 <br />
 <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 
-<!-- RPG 存档点页脚 -->
+<!-- 温暖营地页脚 -->
 <p>
-  <code>💾 SAVE POINT · THANKS FOR VISITING @INKMOTE · PRESS ★ TO SAVE PROGRESS</code>
+  <code>🏕️ WARM CAMPFIRE · THANKS FOR STOPPING BY · REST A WHILE</code>
 </p>
 
 </div>

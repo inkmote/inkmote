@@ -23,8 +23,8 @@ jobs:
         with:
           github_user_name: inkmote
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=e07a5f&color_dots=#ebedf0,#d8f3dc,#95d5b2,#52b788,#2d6a4f
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=f6c177&color_dots=#161b22,#1b4332,#2d6a4f,#52b788,#95d5b2
+            dist/github-contribution-grid-snake.svg?color_snake=#7C3AED&color_dots=#F3F4F6,#D1FAE5,#6EE7B7,#10B981,#059669
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#A78BFA&color_dots=#1B1829,#064E3B,#047857,#10B981,#34D399
 
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4

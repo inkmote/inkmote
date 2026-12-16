@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="164" viewBox="0 0 900 164" role="img" aria-label="inkmote Mindful Healing Note">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif SC", "Times New Roman", serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+      .ring { transform-origin: 760px 82px; animation: softBreathe 8s ease-in-out infinite; }
+      @keyframes softBreathe {
+        0%, 100% { transform: scale(0.88); opacity: 0.45; }
+        50% { transform: scale(1.1); opacity: 0.9; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .ring { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="884" height="148" rx="20" fill="#1B1829" stroke="#2E2942" stroke-width="1.5"/>
+
+  <!-- Left Subtle Accent Bar -->
+  <rect x="34" y="34" width="4" height="96" rx="2" fill="#34D399"/>
+
+  <!-- Quote Content -->
+  <g transform="translate(56, 40)">
+    <text x="0" y="14" fill="#34D399" font-size="11.5" font-weight="600" letter-spacing="1" class="mono">MINDFUL NOTE · 致路过的你</text>
+    <text x="0" y="48" fill="#F8FAFC" font-size="16" font-weight="600" class="serif">「不急于追赶喧嚣，把注意力留给真正值得打磨的细节。」</text>
+    <text x="0" y="76" fill="#CBD5E1" font-size="13.5" class="sans">每一次安静的提交，都是在为未来的自己种下一片会呼吸的绿荫。</text>
+  </g>
+
+  <!-- Right Gentle Breathing Anchor -->
+  <g>
+    <circle cx="760" cy="82" r="46" fill="#132A24" stroke="#1D4037" stroke-width="1.2" class="ring"/>
+    <circle cx="760" cy="82" r="24" fill="#231F35" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="760" y="79" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="600" class="mono">BREATHE</text>
+    <text x="760" y="94" text-anchor="middle" fill="#34D399" font-size="9.5" class="mono">4 · 4 · 4</text>
+  </g>
+</svg>

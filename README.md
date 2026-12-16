@@ -1,40 +1,41 @@
 <div align="center">
 
-<!-- 顶部治愈系像素小屋 Banner -->
-<img src="./assets/hero-banner.svg" alt="inkmote Cozy Pixel Cottage Banner" width="100%" />
+<!-- Hero Sanctuary Banner (Light / Dark 自适应) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-light.svg" alt="inkmote calm sanctuary banner" width="100%" />
+</picture>
 
 <br />
 <br />
 
-<!-- 暖色调像素风徽章 -->
+<!-- 极简语义化状态徽章 -->
 <p>
   <a href="https://github.com/inkmote">
-    <img src="https://img.shields.io/badge/HELLO-INKMOTE-f6c177?style=for-the-badge&labelColor=231f2e" alt="Hello Inkmote" />
+    <img src="https://img.shields.io/badge/inkmote-sanctuary-7C3AED?style=flat-square&labelColor=1B1829" alt="inkmote sanctuary" />
   </a>
-  <img src="https://img.shields.io/badge/VIBE-COZY%20PIXEL-a3d9a5?style=for-the-badge&labelColor=231f2e" alt="Cozy Pixel" />
-  <img src="https://img.shields.io/badge/MOOD-CALM%20%26%20CRAFTING-9ccfd8?style=for-the-badge&labelColor=231f2e" alt="Calm and Crafting" />
+  <img src="https://img.shields.io/badge/pace-mindful%20craft-059669?style=flat-square&labelColor=1B1829" alt="mindful craft" />
   <a href="https://github.com/inkmote?tab=followers">
-    <img src="https://img.shields.io/github/followers/inkmote?label=FRIENDS&style=for-the-badge&color=ea9a97&labelColor=231f2e" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/inkmote?label=followers&style=flat-square&color=8B5CF6&labelColor=1B1829" alt="followers" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=inkmote&label=visitors&color=059669&style=flat-square" alt="visitors" />
 </p>
-
-<!-- 极简来访计数徽章 -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=inkmote&label=VISITORS&color=81b29a&style=flat-square" alt="Profile Visitors" />
-</p>
-
-<img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
-
-<!-- 治愈系像素书桌状态面板 -->
-<h2>☕ PIXEL DESK · 像素工作台</h2>
-
-<img src="./assets/pixel-desk-card.svg" alt="inkmote Cozy Pixel Desk Status" width="100%" />
 
 <br />
-<img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 
-<!-- 森林草坪配色贪吃蛇贡献图 -->
-<h2>🌿 GARDEN SNAKE · 像素草坪贡献图</h2>
+<!-- Soft Bento 个人概览卡片 (Light / Dark 自适应) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
+  <img src="./assets/bento-light.svg" alt="inkmote profile overview" width="100%" />
+</picture>
+
+<br />
+<br />
+
+<!-- 森林绿 × 薰衣草紫 贡献贪吃蛇 (Light / Dark 自适应) -->
+<h3>Digital Garden · 贡献花园</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inkmote/inkmote/output/github-contribution-grid-snake-dark.svg" />
@@ -43,48 +44,44 @@
 </picture>
 
 <br />
-<img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
+<br />
 
-<!-- 日常小事与像素明信片 -->
-<h2>🏡 QUIET CORNER · 治愈角落</h2>
-
-<img src="./assets/cozy-corner.svg" alt="inkmote Cozy Pixel Journal and Postcard" width="100%" />
+<!-- 治愈便签与呼吸提示卡片 (Light / Dark 自适应) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/note-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/note-light.svg" />
+  <img src="./assets/note-light.svg" alt="inkmote mindful note" width="100%" />
+</picture>
 
 <br />
 
 <details>
-  <summary><b>💌 拆开一封像素明信片 · 今日份温柔提醒</b></summary>
+  <summary><b>打开今日份静心小记</b></summary>
   <br />
   <table>
     <tr>
-      <th align="center">🌱 编号</th>
-      <th align="left">✨ 一句小确幸</th>
+      <th align="center">No.</th>
+      <th align="left">Gentle Reminder</th>
     </tr>
     <tr>
-      <td align="center"><code>#01</code></td>
-      <td align="left">「记得喝口温水，伸个懒腰，休息也是进度条的一部分。」</td>
+      <td align="center"><code>01</code></td>
+      <td align="left">松开肩膀，喝口温水，休息本身就是创造力的一部分。</td>
     </tr>
     <tr>
-      <td align="center"><code>#02</code></td>
-      <td align="left">「好的作品不是赶出来的，是一块一块像素安静搭出来的。」</td>
+      <td align="center"><code>02</code></td>
+      <td align="left">好的作品不必喧哗，清晰与克制自有力量。</td>
     </tr>
     <tr>
-      <td align="center"><code>#03</code></td>
-      <td align="left">「哪怕今天只修好了一个小问题，也值得给自己点一盏暖灯。」</td>
-    </tr>
-    <tr>
-      <td align="center"><code>#04</code></td>
-      <td align="left">「慢一点没关系，晚风和星光都会等你。」</td>
+      <td align="center"><code>03</code></td>
+      <td align="left">哪怕今天只向前推进了一小步，也已经很棒了。</td>
     </tr>
   </table>
 </details>
 
 <br />
-<img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 
-<!-- 温暖营地页脚 -->
 <p>
-  <code>🏕️ WARM CAMPFIRE · THANKS FOR STOPPING BY · REST A WHILE</code>
+  <sub>Thanks for visiting · Take a slow breath and enjoy your day.</sub>
 </p>
 
 </div>
